@@ -6,12 +6,12 @@
   <a href="https://www.linkedin.com/in/naveenprasanth-m-3613a5386"><img src="https://img.shields.io/badge/Open_to_internships-238636?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Open to internships" /></a>
 </p>
 
-I'm a cybersecurity student at Rathinam Technical Campus, Coimbatore. I build **security tools**, **AI that runs on your own device**, and **web apps with a bit of personality**. The cat above is one of mine: it's the face of my [desktop assistant](https://github.com/CY3ER-CAT/cy3er-cat-assistant).
+I'm a cybersecurity student at Rathinam Technical Campus, Coimbatore. I build **security tools**, **AI that runs on your own device**, and **web apps with a bit of personality**. The cat above is one of mine: it's the face of my [desktop assistant](https://github.com/CY3ER-CAT/cybercat-ai).
 
 ## Things I've built 🛠️
 
 - 🌿 **[AGRI-DETECT](https://github.com/CY3ER-CAT/AGRI-DETECT)**: an offline crop-health app for farmers, covering 30 crops and 317 problems in 8 languages
-- 🐱 **[CY3ER CAT Assistant](https://github.com/CY3ER-CAT/cy3er-cat-assistant)**: a local desktop AI that speaks English and Tamil, and asks before doing anything risky *(in development)*
+- 🐱 **[CyberCat AI](https://github.com/CY3ER-CAT/cybercat-ai)**: a local desktop AI that speaks English and Tamil, and asks before doing anything risky *(in development)*
 - 🔐 **[Secure Login System](https://github.com/CY3ER-CAT/secure-login-system)**: two-factor sign-in, CSRF protection, rate limiting and account lockout
 - 🎣 **[Phishing Email Detector](https://github.com/CY3ER-CAT/phishing-email-detector)**: machine learning with 34 handcrafted security features
 - 🔎 **[Vulnerability Scanner](https://github.com/CY3ER-CAT/vulnerability-scanner)**: safe checks for authorized systems, explained in plain language
